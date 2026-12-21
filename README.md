@@ -1,4 +1,4 @@
-# dcit201-assignment1-java-22489732
+# DCIT201-assignment1-java-22489732
 
 - **Full name:** SALOMEY APPIAH
 - **Student ID:** 22489732
